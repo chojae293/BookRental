@@ -1,0 +1,2 @@
+# 구글 비밀번호가 들어있는 메일 설정 파일
+src/main/webapp/WEB-INF/spring/mail-context.xml

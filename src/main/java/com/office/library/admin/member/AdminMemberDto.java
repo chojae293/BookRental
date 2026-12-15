@@ -109,4 +109,6 @@ public class AdminMemberDto {
 		this.a_m_mod_date = a_m_mod_date;
 	}
 
+
+
 }
