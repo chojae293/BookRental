@@ -9,9 +9,7 @@
 
 <jsp:include page="../../include/title.jsp" />
 
-<link href="<c:url value='/resources/css/admin/create_account_result_form.css' />" rel="stylesheet" type="text/css">
-
-
+<link href="<c:url value='/resources/css/admin/create_account_result.css' />" rel="stylesheet" type="text/css">
 
 </head>
 <body>
@@ -25,9 +23,9 @@
 			<div class="word">
 				<h3>CREATE ACCOUNT FAIL!!</h3>
 			</div>
-			
+
 			<div class="others">
-		     	<a href="<c:url value='/admin/member/createAccountForm'/>">create</a>
+				<a href="<c:url value='/admin/member/createAccountForm'/>">create account</a>
 				<a href="<c:url value='/admin/member/loginForm'/>">login</a>
 			</div>
 			

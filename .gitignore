@@ -1,0 +1,9 @@
+# 구글 비밀번호가 들어있는 메일 설정 파일
+src/main/webapp/WEB-INF/spring/mail-context.xml
+
+# Claude 가 만든 백업 (올리지 않는다)
+*backup*/
+*.bak
+
+# 이클립스가 자동으로 만드는 빌드 결과물 (올리지 않는다)
+target/
