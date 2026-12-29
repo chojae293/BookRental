@@ -8,7 +8,7 @@
 <meta charset="UTF-8">
 <jsp:include page="../../include/title.jsp" />
 
-<link href="<c:url value='/resources/css/user/create_account_form.css'/>" rel="stylesheet" type="text/css">
+<link href="<c:url value='/resources/css/user/login_form.css'/>" rel="stylesheet" type="text/css">
 
 <jsp:include page="../include/login_form_js.jsp" />
 
@@ -45,6 +45,7 @@
 			</div>
 			
 			<div class="others">
+				
 				<a href="<c:url value='/user/member/findPasswordForm'/>">find password</a>
 				<a href="<c:url value='/user/member/createAccountForm'/>">create account</a>
 				
